@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+.env
+
+# Node / Frontend
+node_modules/
+dist/
+build/
+
+# Docker
+*.log
+
+# OS / Editor
+.DS_Store
+.idea/
+.vscode/
